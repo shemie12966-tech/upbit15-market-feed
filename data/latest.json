@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-03T22:01:16+00:00",
-  "generated_at_kst": "2026-12-04T07:01:16+09:00",
+  "generated_at_utc": "2026-12-03T23:01:12+00:00",
+  "generated_at_kst": "2026-12-04T08:01:12+09:00",
   "source": "Upbit public REST API",
   "symbols": [
     "BTC",
@@ -25,23 +25,23 @@
       "market": "KRW-BTC",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 73161000.0,
-          "previous_close_krw": 71789000.0,
-          "change_pct": 1.911,
-          "rsi14_wilder": 42.41,
-          "mfi14": 35.5,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 73140000.0,
+          "previous_close_krw": 73161000.0,
+          "change_pct": -0.029,
+          "rsi14_wilder": 42.33,
+          "mfi14": 38.25,
           "psar": {
-            "value": 74500739.2,
+            "value": 74326709.632,
             "side": "above"
           },
-          "sma20": 74319750.0,
-          "sma50": 77973180.0,
-          "volume": 411.69493767,
-          "volume_ratio_to_previous20": 0.792,
+          "sma20": 73992250.0,
+          "sma50": 77810460.0,
+          "volume": 213.28261888,
+          "volume_ratio_to_previous20": 0.397,
           "prior20_high_krw": 80150000.0,
           "prior20_low_krw": 70108000.0,
-          "swing_structure": "LH_LL",
+          "swing_structure": "mixed",
           "stale_periods": 0.02
         },
         "4H": {
@@ -62,7 +62,7 @@
           "prior20_high_krw": 82463000.0,
           "prior20_low_krw": 70108000.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -82,7 +82,7 @@
           "prior20_high_krw": 100443000.0,
           "prior20_low_krw": 76433000.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -102,35 +102,35 @@
           "prior20_high_krw": 117646000.0,
           "prior20_low_krw": 76433000.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 73459000.0,
-        "observed_at_kst": "2026-12-04T07:01:49+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0767422862
+        "trade_price_krw": 72948000.0,
+        "observed_at_kst": "2026-12-04T08:01:39+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.0831647081
       }
     },
     "XRP": {
       "market": "KRW-XRP",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 1180.0,
-          "previous_close_krw": 1171.0,
-          "change_pct": 0.769,
-          "rsi14_wilder": 38.0,
-          "mfi14": 32.42,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 1178.0,
+          "previous_close_krw": 1180.0,
+          "change_pct": -0.169,
+          "rsi14_wilder": 37.36,
+          "mfi14": 32.32,
           "psar": {
-            "value": 1206.21298048,
+            "value": 1202.54020165,
             "side": "above"
           },
-          "sma20": 1201.4,
-          "sma50": 1241.08,
-          "volume": 7678219.71041964,
-          "volume_ratio_to_previous20": 0.739,
-          "prior20_high_krw": 1257.0,
+          "sma20": 1197.9,
+          "sma50": 1238.86,
+          "volume": 5088091.65767406,
+          "volume_ratio_to_previous20": 0.478,
+          "prior20_high_krw": 1256.0,
           "prior20_low_krw": 1145.0,
           "swing_structure": "LH_LL",
           "stale_periods": 0.02
@@ -153,7 +153,7 @@
           "prior20_high_krw": 1293.0,
           "prior20_low_krw": 1172.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -173,7 +173,7 @@
           "prior20_high_krw": 1435.0,
           "prior20_low_krw": 1191.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -193,35 +193,35 @@
           "prior20_high_krw": 2331.0,
           "prior20_low_krw": 1191.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 1184.0,
-        "observed_at_kst": "2026-12-04T07:01:49+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.054313099
+        "trade_price_krw": 1173.0,
+        "observed_at_kst": "2026-12-04T08:01:39+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.0630990415
       }
     },
     "ETH": {
       "market": "KRW-ETH",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 2227000.0,
-          "previous_close_krw": 2205000.0,
-          "change_pct": 0.998,
-          "rsi14_wilder": 58.54,
-          "mfi14": 34.62,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 2222000.0,
+          "previous_close_krw": 2227000.0,
+          "change_pct": -0.225,
+          "rsi14_wilder": 57.48,
+          "mfi14": 38.03,
           "psar": {
-            "value": 2108446.4029653,
+            "value": 2126992.83460946,
             "side": "below"
           },
-          "sma20": 2158250.0,
-          "sma50": 2210960.0,
-          "volume": 3358.44621546,
-          "volume_ratio_to_previous20": 0.776,
-          "prior20_high_krw": 2246000.0,
+          "sma20": 2157850.0,
+          "sma50": 2210120.0,
+          "volume": 1663.6831793,
+          "volume_ratio_to_previous20": 0.372,
+          "prior20_high_krw": 2263000.0,
           "prior20_low_krw": 2038000.0,
           "swing_structure": "mixed",
           "stale_periods": 0.02
@@ -244,7 +244,7 @@
           "prior20_high_krw": 2318000.0,
           "prior20_low_krw": 2038000.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -264,7 +264,7 @@
           "prior20_high_krw": 2797000.0,
           "prior20_low_krw": 2125000.0,
           "swing_structure": "LH_LL",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -284,37 +284,37 @@
           "prior20_high_krw": 3777000.0,
           "prior20_low_krw": 2125000.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 2237000.0,
-        "observed_at_kst": "2026-12-04T07:01:50+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": 0.0058453237
+        "trade_price_krw": 2217000.0,
+        "observed_at_kst": "2026-12-04T08:01:35+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.003147482
       }
     },
     "SOL": {
       "market": "KRW-SOL",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 94450.0,
-          "previous_close_krw": 93350.0,
-          "change_pct": 1.178,
-          "rsi14_wilder": 56.26,
-          "mfi14": 39.79,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 95000.0,
+          "previous_close_krw": 94450.0,
+          "change_pct": 0.582,
+          "rsi14_wilder": 58.1,
+          "mfi14": 39.63,
           "psar": {
-            "value": 88532.84891754,
+            "value": 89070.22100414,
             "side": "below"
           },
-          "sma20": 91647.5,
-          "sma50": 95025.0,
-          "volume": 30260.81268351,
-          "volume_ratio_to_previous20": 0.52,
-          "prior20_high_krw": 96150.0,
+          "sma20": 91627.5,
+          "sma50": 94949.0,
+          "volume": 28763.07788592,
+          "volume_ratio_to_previous20": 0.484,
+          "prior20_high_krw": 96050.0,
           "prior20_low_krw": 86200.0,
-          "swing_structure": "LH_LL",
+          "swing_structure": "mixed",
           "stale_periods": 0.02
         },
         "4H": {
@@ -335,7 +335,7 @@
           "prior20_high_krw": 99750.0,
           "prior20_low_krw": 86200.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -355,7 +355,7 @@
           "prior20_high_krw": 113500.0,
           "prior20_low_krw": 89850.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -375,13 +375,13 @@
           "prior20_high_krw": 169700.0,
           "prior20_low_krw": 89850.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
         "trade_price_krw": 94800.0,
-        "observed_at_kst": "2026-12-04T07:01:48+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
+        "observed_at_kst": "2026-12-04T08:01:38+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
         "signed_change_rate": -0.0047244094
       }
     },
@@ -389,23 +389,23 @@
       "market": "KRW-LINK",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 11810.0,
-          "previous_close_krw": 11670.0,
-          "change_pct": 1.2,
-          "rsi14_wilder": 52.36,
-          "mfi14": 40.62,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 11860.0,
+          "previous_close_krw": 11810.0,
+          "change_pct": 0.423,
+          "rsi14_wilder": 54.26,
+          "mfi14": 43.75,
           "psar": {
-            "value": 11969.4,
+            "value": 11960.0,
             "side": "above"
           },
-          "sma20": 11668.0,
-          "sma50": 11892.2,
-          "volume": 27374.99900034,
-          "volume_ratio_to_previous20": 0.94,
+          "sma20": 11665.0,
+          "sma50": 11884.4,
+          "volume": 10244.94113026,
+          "volume_ratio_to_previous20": 0.34,
           "prior20_high_krw": 12010.0,
           "prior20_low_krw": 11220.0,
-          "swing_structure": "LH_LL",
+          "swing_structure": "mixed",
           "stale_periods": 0.02
         },
         "4H": {
@@ -426,7 +426,7 @@
           "prior20_high_krw": 12690.0,
           "prior20_low_krw": 11220.0,
           "swing_structure": "LH_LL",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -446,7 +446,7 @@
           "prior20_high_krw": 13940.0,
           "prior20_low_krw": 11020.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -466,13 +466,13 @@
           "prior20_high_krw": 21420.0,
           "prior20_low_krw": 11020.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
         "trade_price_krw": 11830.0,
-        "observed_at_kst": "2026-12-04T07:01:38+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
+        "observed_at_kst": "2026-12-04T08:01:35+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
         "signed_change_rate": -0.0092127303
       }
     },
@@ -480,23 +480,23 @@
       "market": "KRW-ONDO",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 366.0,
-          "previous_close_krw": 362.0,
-          "change_pct": 1.105,
-          "rsi14_wilder": 51.43,
-          "mfi14": 39.97,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 368.0,
+          "previous_close_krw": 366.0,
+          "change_pct": 0.546,
+          "rsi14_wilder": 53.32,
+          "mfi14": 40.63,
           "psar": {
-            "value": 348.44290432,
+            "value": 349.97633006,
             "side": "below"
           },
-          "sma20": 361.65,
-          "sma50": 371.08,
-          "volume": 1881161.36955986,
-          "volume_ratio_to_previous20": 0.655,
+          "sma20": 361.35,
+          "sma50": 370.78,
+          "volume": 1438293.51505937,
+          "volume_ratio_to_previous20": 0.489,
           "prior20_high_krw": 378.0,
           "prior20_low_krw": 342.0,
-          "swing_structure": "LH_LL",
+          "swing_structure": "mixed",
           "stale_periods": 0.02
         },
         "4H": {
@@ -517,7 +517,7 @@
           "prior20_high_krw": 390.0,
           "prior20_low_krw": 342.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -537,7 +537,7 @@
           "prior20_high_krw": 490.0,
           "prior20_low_krw": 352.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -557,34 +557,34 @@
           "prior20_high_krw": 824.0,
           "prior20_low_krw": 352.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 368.0,
-        "observed_at_kst": "2026-12-04T07:01:50+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0134048257
+        "trade_price_krw": 367.0,
+        "observed_at_kst": "2026-12-04T08:01:34+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.0160857909
       }
     },
     "HBAR": {
       "market": "KRW-HBAR",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 69.0,
-          "previous_close_krw": 68.6,
-          "change_pct": 0.583,
-          "rsi14_wilder": 55.09,
-          "mfi14": 45.64,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 69.1,
+          "previous_close_krw": 69.0,
+          "change_pct": 0.145,
+          "rsi14_wilder": 55.57,
+          "mfi14": 42.9,
           "psar": {
-            "value": 66.61979893,
+            "value": 66.924611,
             "side": "below"
           },
-          "sma20": 67.64,
-          "sma50": 68.074,
-          "volume": 3921547.88424689,
-          "volume_ratio_to_previous20": 0.545,
+          "sma20": 67.735,
+          "sma50": 68.066,
+          "volume": 2922571.09703469,
+          "volume_ratio_to_previous20": 0.402,
           "prior20_high_krw": 71.7,
           "prior20_low_krw": 64.1,
           "swing_structure": "HH_HL",
@@ -608,7 +608,7 @@
           "prior20_high_krw": 72.0,
           "prior20_low_krw": 64.1,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -628,7 +628,7 @@
           "prior20_high_krw": 89.4,
           "prior20_low_krw": 66.3,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -648,34 +648,34 @@
           "prior20_high_krw": 178.0,
           "prior20_low_krw": 66.3,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 69.2,
-        "observed_at_kst": "2026-12-04T07:01:38+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": 0.0282317979
+        "trade_price_krw": 68.6,
+        "observed_at_kst": "2026-12-04T08:01:36+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": 0.0193164933
       }
     },
     "XLM": {
       "market": "KRW-XLM",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 161.0,
-          "previous_close_krw": 160.0,
-          "change_pct": 0.625,
-          "rsi14_wilder": 52.34,
-          "mfi14": 52.93,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 160.0,
+          "previous_close_krw": 161.0,
+          "change_pct": -0.621,
+          "rsi14_wilder": 49.24,
+          "mfi14": 54.13,
           "psar": {
-            "value": 155.50243651,
+            "value": 155.95229032,
             "side": "below"
           },
-          "sma20": 158.75,
-          "sma50": 163.06,
-          "volume": 4823765.91736508,
-          "volume_ratio_to_previous20": 0.78,
+          "sma20": 158.6,
+          "sma50": 162.86,
+          "volume": 1574843.56906116,
+          "volume_ratio_to_previous20": 0.251,
           "prior20_high_krw": 164.0,
           "prior20_low_krw": 152.0,
           "swing_structure": "mixed",
@@ -699,7 +699,7 @@
           "prior20_high_krw": 171.0,
           "prior20_low_krw": 152.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -719,7 +719,7 @@
           "prior20_high_krw": 205.0,
           "prior20_low_krw": 163.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -739,34 +739,34 @@
           "prior20_high_krw": 321.0,
           "prior20_low_krw": 165.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 161.0,
-        "observed_at_kst": "2026-12-04T07:01:49+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0122699387
+        "trade_price_krw": 160.0,
+        "observed_at_kst": "2026-12-04T08:01:34+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.018404908
       }
     },
     "RENDER": {
       "market": "KRW-RENDER",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 1686.0,
-          "previous_close_krw": 1683.0,
-          "change_pct": 0.178,
-          "rsi14_wilder": 48.79,
-          "mfi14": 46.5,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 1700.0,
+          "previous_close_krw": 1686.0,
+          "change_pct": 0.83,
+          "rsi14_wilder": 52.09,
+          "mfi14": 45.84,
           "psar": {
-            "value": 1633.82113196,
+            "value": 1638.46828668,
             "side": "below"
           },
-          "sma20": 1680.45,
-          "sma50": 1709.44,
-          "volume": 11816.53174406,
-          "volume_ratio_to_previous20": 0.421,
+          "sma20": 1680.3,
+          "sma50": 1708.28,
+          "volume": 4270.72150329,
+          "volume_ratio_to_previous20": 0.155,
           "prior20_high_krw": 1750.0,
           "prior20_low_krw": 1603.0,
           "swing_structure": "HH_HL",
@@ -790,7 +790,7 @@
           "prior20_high_krw": 1793.0,
           "prior20_low_krw": 1603.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -810,7 +810,7 @@
           "prior20_high_krw": 2121.0,
           "prior20_low_krw": 1648.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -830,34 +830,34 @@
           "prior20_high_krw": 3015.0,
           "prior20_low_krw": 1648.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 1687.0,
-        "observed_at_kst": "2026-12-04T07:00:05+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0128730252
+        "trade_price_krw": 1700.0,
+        "observed_at_kst": "2026-12-04T08:00:08+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.0052662376
       }
     },
     "TAO": {
       "market": "KRW-TAO",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 240400.0,
-          "previous_close_krw": 238900.0,
-          "change_pct": 0.628,
-          "rsi14_wilder": 52.09,
-          "mfi14": 49.88,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 242000.0,
+          "previous_close_krw": 240400.0,
+          "change_pct": 0.666,
+          "rsi14_wilder": 54.04,
+          "mfi14": 48.72,
           "psar": {
-            "value": 231900.95317859,
+            "value": 232200.0,
             "side": "below"
           },
-          "sma20": 236705.0,
-          "sma50": 242204.0,
-          "volume": 177.27698871,
-          "volume_ratio_to_previous20": 0.281,
+          "sma20": 236455.0,
+          "sma50": 242042.0,
+          "volume": 88.14783578,
+          "volume_ratio_to_previous20": 0.14,
           "prior20_high_krw": 247700.0,
           "prior20_low_krw": 223300.0,
           "swing_structure": "mixed",
@@ -881,7 +881,7 @@
           "prior20_high_krw": 252700.0,
           "prior20_low_krw": 223300.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -901,7 +901,7 @@
           "prior20_high_krw": 298500.0,
           "prior20_low_krw": 229000.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -921,34 +921,34 @@
           "prior20_high_krw": 462200.0,
           "prior20_low_krw": 229000.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 240400.0,
-        "observed_at_kst": "2026-12-04T06:56:55+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0187755102
+        "trade_price_krw": 242000.0,
+        "observed_at_kst": "2026-12-04T07:59:27+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": -0.012244898
       }
     },
     "AKT": {
       "market": "KRW-AKT",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
           "close_krw": 602.0,
-          "previous_close_krw": 600.0,
-          "change_pct": 0.333,
+          "previous_close_krw": 602.0,
+          "change_pct": 0.0,
           "rsi14_wilder": 44.11,
-          "mfi14": 42.66,
+          "mfi14": 41.37,
           "psar": {
-            "value": 615.430976,
+            "value": 614.05373696,
             "side": "above"
           },
-          "sma20": 606.3,
-          "sma50": 626.3,
-          "volume": 73711.83932325,
-          "volume_ratio_to_previous20": 0.931,
+          "sma20": 604.9,
+          "sma50": 625.28,
+          "volume": 16014.33059125,
+          "volume_ratio_to_previous20": 0.195,
           "prior20_high_krw": 633.0,
           "prior20_low_krw": 581.0,
           "swing_structure": "LH_LL",
@@ -972,7 +972,7 @@
           "prior20_high_krw": 673.0,
           "prior20_low_krw": 584.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -992,7 +992,7 @@
           "prior20_high_krw": 819.0,
           "prior20_low_krw": 605.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -1012,13 +1012,13 @@
           "prior20_high_krw": 1159.0,
           "prior20_low_krw": 587.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
         "trade_price_krw": 602.0,
-        "observed_at_kst": "2026-12-04T07:00:37+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
+        "observed_at_kst": "2026-12-04T08:00:18+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
         "signed_change_rate": -0.0368
       }
     },
@@ -1026,23 +1026,23 @@
       "market": "KRW-WLD",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 322.0,
-          "previous_close_krw": 318.0,
-          "change_pct": 1.258,
-          "rsi14_wilder": 52.79,
-          "mfi14": 57.63,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 324.0,
+          "previous_close_krw": 322.0,
+          "change_pct": 0.621,
+          "rsi14_wilder": 54.74,
+          "mfi14": 58.74,
           "psar": {
-            "value": 301.61560634,
+            "value": 302.22329421,
             "side": "below"
           },
-          "sma20": 317.2,
-          "sma50": 322.94,
-          "volume": 834097.35640573,
-          "volume_ratio_to_previous20": 0.627,
+          "sma20": 317.05,
+          "sma50": 322.74,
+          "volume": 1014215.47105799,
+          "volume_ratio_to_previous20": 0.746,
           "prior20_high_krw": 332.0,
           "prior20_low_krw": 297.0,
-          "swing_structure": "mixed",
+          "swing_structure": "HH_HL",
           "stale_periods": 0.02
         },
         "4H": {
@@ -1063,7 +1063,7 @@
           "prior20_high_krw": 340.0,
           "prior20_low_krw": 297.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -1083,7 +1083,7 @@
           "prior20_high_krw": 421.0,
           "prior20_low_krw": 290.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -1103,34 +1103,34 @@
           "prior20_high_krw": 841.0,
           "prior20_low_krw": 290.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 323.0,
-        "observed_at_kst": "2026-12-04T07:01:43+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": 0
+        "trade_price_krw": 324.0,
+        "observed_at_kst": "2026-12-04T08:01:30+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": 0.0030959752
       }
     },
     "GRT": {
       "market": "KRW-GRT",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
           "close_krw": 21.4,
-          "previous_close_krw": 21.2,
-          "change_pct": 0.943,
+          "previous_close_krw": 21.4,
+          "change_pct": 0.0,
           "rsi14_wilder": 52.91,
-          "mfi14": 54.31,
+          "mfi14": 52.6,
           "psar": {
-            "value": 20.50757858,
+            "value": 20.59112386,
             "side": "below"
           },
           "sma20": 21.01,
-          "sma50": 21.52,
-          "volume": 271174.53899085,
-          "volume_ratio_to_previous20": 0.222,
+          "sma50": 21.502,
+          "volume": 15564.20906886,
+          "volume_ratio_to_previous20": 0.013,
           "prior20_high_krw": 21.9,
           "prior20_low_krw": 19.9,
           "swing_structure": "HH_HL",
@@ -1154,7 +1154,7 @@
           "prior20_high_krw": 22.8,
           "prior20_low_krw": 19.9,
           "swing_structure": "LH_LL",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -1174,7 +1174,7 @@
           "prior20_high_krw": 25.0,
           "prior20_low_krw": 20.7,
           "swing_structure": "mixed",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -1194,13 +1194,13 @@
           "prior20_high_krw": 49.6,
           "prior20_low_krw": 18.2,
           "swing_structure": "mixed",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
         "trade_price_krw": 21.4,
-        "observed_at_kst": "2026-12-04T07:00:46+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
+        "observed_at_kst": "2026-12-04T08:00:01+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
         "signed_change_rate": -0.0046511628
       }
     },
@@ -1208,20 +1208,20 @@
       "market": "KRW-ENA",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 140.0,
-          "previous_close_krw": 138.0,
-          "change_pct": 1.449,
-          "rsi14_wilder": 54.54,
-          "mfi14": 45.01,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 141.0,
+          "previous_close_krw": 140.0,
+          "change_pct": 0.714,
+          "rsi14_wilder": 56.31,
+          "mfi14": 48.16,
           "psar": {
-            "value": 127.978117,
+            "value": 128.57899232,
             "side": "below"
           },
-          "sma20": 136.5,
-          "sma50": 140.14,
-          "volume": 6872408.10286461,
-          "volume_ratio_to_previous20": 0.869,
+          "sma20": 136.35,
+          "sma50": 140.06,
+          "volume": 4282882.7863791,
+          "volume_ratio_to_previous20": 0.535,
           "prior20_high_krw": 146.0,
           "prior20_low_krw": 126.0,
           "swing_structure": "mixed",
@@ -1245,7 +1245,7 @@
           "prior20_high_krw": 150.0,
           "prior20_low_krw": 126.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -1265,7 +1265,7 @@
           "prior20_high_krw": 200.0,
           "prior20_low_krw": 123.0,
           "swing_structure": "LH_LL",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -1285,34 +1285,34 @@
           "prior20_high_krw": 399.0,
           "prior20_low_krw": 108.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 140.0,
-        "observed_at_kst": "2026-12-04T07:01:49+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": -0.0070921986
+        "trade_price_krw": 141.0,
+        "observed_at_kst": "2026-12-04T08:01:25+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": 0
       }
     },
     "AAVE": {
       "market": "KRW-AAVE",
       "frames": {
         "1H": {
-          "closed_at_kst": "2026-12-04T07:00:00+09:00",
-          "close_krw": 127000.0,
-          "previous_close_krw": 125400.0,
-          "change_pct": 1.276,
-          "rsi14_wilder": 55.71,
-          "mfi14": 46.4,
+          "closed_at_kst": "2026-12-04T08:00:00+09:00",
+          "close_krw": 127600.0,
+          "previous_close_krw": 127000.0,
+          "change_pct": 0.472,
+          "rsi14_wilder": 57.23,
+          "mfi14": 46.61,
           "psar": {
-            "value": 119983.84584626,
+            "value": 120665.13817856,
             "side": "below"
           },
-          "sma20": 123800.0,
-          "sma50": 127566.0,
-          "volume": 1036.35427115,
-          "volume_ratio_to_previous20": 0.853,
+          "sma20": 123765.0,
+          "sma50": 127470.0,
+          "volume": 905.90351552,
+          "volume_ratio_to_previous20": 0.732,
           "prior20_high_krw": 129200.0,
           "prior20_low_krw": 117200.0,
           "swing_structure": "mixed",
@@ -1336,7 +1336,7 @@
           "prior20_high_krw": 133000.0,
           "prior20_low_krw": 117200.0,
           "swing_structure": "mixed",
-          "stale_periods": 0.51
+          "stale_periods": 0.76
         },
         "1D": {
           "closed_at_kst": "2026-12-03T09:00:00+09:00",
@@ -1356,7 +1356,7 @@
           "prior20_high_krw": 163900.0,
           "prior20_low_krw": 121100.0,
           "swing_structure": "LH_LL",
-          "stale_periods": 0.92
+          "stale_periods": 0.96
         },
         "1W": {
           "closed_at_kst": "2026-11-30T09:00:00+09:00",
@@ -1376,14 +1376,14 @@
           "prior20_high_krw": 254000.0,
           "prior20_low_krw": 120200.0,
           "swing_structure": "HH_HL",
-          "stale_periods": 0.56
+          "stale_periods": 0.57
         }
       },
       "ticker": {
-        "trade_price_krw": 127500.0,
-        "observed_at_kst": "2026-12-04T07:01:49+09:00",
-        "collected_at_kst": "2026-12-04T07:01:50+09:00",
-        "signed_change_rate": 0.0023584906
+        "trade_price_krw": 127600.0,
+        "observed_at_kst": "2026-12-04T08:01:12+09:00",
+        "collected_at_kst": "2026-12-04T08:01:39+09:00",
+        "signed_change_rate": 0.0031446541
       }
     }
   }
